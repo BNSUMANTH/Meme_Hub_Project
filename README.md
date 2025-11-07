@@ -2,6 +2,9 @@
 # memeHUB
 
 memeHUB is a web application for creating, sharing, and interacting with memes. Users can sign up, log in, create memes with custom captions, like/dislike/comment on memes, and manage their profiles. The app features a trending feed, dark mode, and AI-powered meme caption suggestions.
+## 🚀 Deployment Link
+
+🔗 **Live Demo:** [memeHUB Deployment](<https://silly-melba-9a3820.netlify.app/js/dashboard>)
 
 ## Features
 
